@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 64" width="1500" height="64" preserveAspectRatio="none">
+  <filter id="rasgado" x="-5%" y="-100%" width="110%" height="300%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".072 .155" numOctaves="4" seed="12" result="ruido"/>
+    <feDisplacementMap in="SourceGraphic" in2="ruido" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <path fill="#f9f5eb" filter="url(#rasgado)" d="M-20 27 19 32 51 29 103 36 131 34 192 42 254 35 283 40 297 37 342 42 368 39 402 43 434 38 532 33 563 28 586 32 603 30 624 34 658 35 691 32 745 42 817 37 843 41 893 35 930 36 962 29 986 30 1033 26 1100 34 1136 32 1175 37 1211 32 1280 36 1322 27 1346 28 1397 21 1419 23 1463 17 1520 25V90H-20Z"/>
+</svg>
